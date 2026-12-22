@@ -6,6 +6,10 @@
 [![Stable][pypi-status]][pypi-home]
 [![Format][pypi-format]][pypi-home]
 [![Code License][code-license]](LICENSING.md)
+[![DOI][zenodo-badge]][zenodo]
+
+[zenodo-badge]: https://zenodo.org/badge/DOI/10.5281/zenodo.25517374.svg
+[zenodo]: https://doi.org/10.5281/zenodo.25517374
 
 [build-status]: https://github.com/Kautenja/gym-super-mario-bros/actions/workflows/ci.yml/badge.svg?branch=master
 [ci-server]: https://github.com/Kautenja/gym-super-mario-bros/actions/workflows/ci.yml
@@ -295,3 +299,5 @@ Download [CITATION.bib](CITATION.bib) for BibTeX, or use
   year = {2018},
 }
 ```
+
+The [Zenodo software archive][zenodo] links all releases under one DOI.
