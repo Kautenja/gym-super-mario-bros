@@ -1,0 +1,39 @@
+name: Citations
+
+'on':
+  pull_request:
+    paths:
+      - README.md
+      - CITATION.cff
+      - CITATION.bib
+      - .zenodo.json
+      - .github/scripts/check_citations.py
+      - .github/workflows/citations.yml
+  push:
+    branches: [master]
+    paths:
+      - README.md
+      - CITATION.cff
+      - CITATION.bib
+      - .zenodo.json
+      - .github/scripts/check_citations.py
+      - .github/workflows/citations.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  citations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install cffconvert==2.0.0 PyYAML==6.0.3
+      - run: cffconvert --validate
+      - run: python .github/scripts/check_citations.py

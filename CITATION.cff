@@ -13,6 +13,10 @@ authors:
     given-names: Christian
     affiliation: Arhythmetic Units
     orcid: "https://orcid.org/0000-0002-5703-4696"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25517374"
+    description: Zenodo concept DOI for all software versions
 repository-code: "https://github.com/Kautenja/gym-super-mario-bros"
 version: "9.1.0"
 date-released: "2026-06-10"
