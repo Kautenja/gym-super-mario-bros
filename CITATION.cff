@@ -11,16 +11,27 @@ abstract: >-
 authors:
   - family-names: Kauten
     given-names: Christian
+    affiliation: Arhythmetic Units
+    orcid: "https://orcid.org/0000-0002-5703-4696"
 repository-code: "https://github.com/Kautenja/gym-super-mario-bros"
 version: "9.1.0"
+date-released: "2026-06-10"
 license: MIT
 license-url: "https://github.com/Kautenja/gym-super-mario-bros/blob/master/LICENSING.md"
+keywords:
+  - Super Mario Bros.
+  - Nintendo Entertainment System
+  - reinforcement learning
+  - Gymnasium
+  - Python
 preferred-citation:
   type: generic
   title: "Super Mario Bros for OpenAI Gym"
   authors:
     - family-names: Kauten
       given-names: Christian
+      affiliation: Arhythmetic Units
+      orcid: "https://orcid.org/0000-0002-5703-4696"
   year: 2018
   publisher:
     name: GitHub

@@ -1,0 +1,21 @@
+{
+  "title": "Super Mario Bros for OpenAI Gym",
+  "upload_type": "software",
+  "description": "A Gymnasium environment for Super Mario Bros., Super Mario Bros. 2 (Lost Levels), Super Mario Bros. 2 (USA), and Super Mario Bros. 3 on the Nintendo Entertainment System, using the nes-py emulator. The MIT license covers original project code. It excludes game ROMs and third-party assets. See LICENSING.md for scope and third-party notices.",
+  "creators": [
+    {
+      "name": "Kauten, Christian",
+      "affiliation": "Arhythmetic Units",
+      "orcid": "0000-0002-5703-4696"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "Super Mario Bros.",
+    "Nintendo Entertainment System",
+    "reinforcement learning",
+    "Gymnasium",
+    "Python"
+  ],
+  "language": "eng"
+}
